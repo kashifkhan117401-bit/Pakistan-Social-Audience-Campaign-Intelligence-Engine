@@ -5,7 +5,7 @@ colorFrom: green
 colorTo: yellow
 sdk: docker
 app_port: 7860
-pinned: false
+pinned: false 
 ---
 
 # 📊 Pakistan Social Audience & Campaign Intelligence Engine (Project 3)   
