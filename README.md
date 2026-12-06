@@ -1,4 +1,4 @@
----
+--- 
 title: Campaign Intelligence Engine
 emoji: 📊
 colorFrom: green 
